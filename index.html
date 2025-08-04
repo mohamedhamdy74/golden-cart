@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter&family=Montserrat:wght@400;600&family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">GoldenCart</div>
+
+      <ul>
+        <li>
+          <div class="search">
+            <input type="search" placeholder="Search for items " />
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </div>
+        </li>
+        <li>
+          <a class="ctg-list" href="#products-grid">Categories</a>
+          <ul>
+            <!-- <li><a href="#">mens clothes</a></li>
+            <li><a href="#">mens clothes</a></li>
+            <li><a href="#">mens clothes</a></li>
+            <li><a href="#">mens clothes</a></li> -->
+          </ul>
+        </li>
+        <li>
+          <a href="#" class="cart-icon-container">
+            <svg
+              class=""
+              xmlns="http://www.w3.org/2000/svg"
+              width="32"
+              height="32"
+              fill="white"
+              viewBox="0 0 256 256"
+            >
+              <path
+                d="M104,216a16,16,0,1,1-16-16A16,16,0,0,1,104,216Zm88-16a16,16,0,1,0,16,16A16,16,0,0,0,192,200ZM239.71,74.14l-25.64,92.28A24.06,24.06,0,0,1,191,184H92.16A24.06,24.06,0,0,1,69,166.42L33.92,40H16a8,8,0,0,1,0-16H40a8,8,0,0,1,7.71,5.86L57.19,64H232a8,8,0,0,1,7.71,10.14ZM221.47,80H61.64l22.81,82.14A8,8,0,0,0,92.16,168H191a8,8,0,0,0,7.71-5.86Z"
+              ></path>
+            </svg>
+            <!-- <span class="cart-count ">3</span> -->
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <section class="hero-section">
+      <img src="imgs/2.jpg" alt="" />
+      <div class="text-area">
+        <h2>Discover Premium Products for Every Style</h2>
+        <p>
+          From cutting-edge electronics to stylish men's and women's fashion,
+          and elegant jewelry — everything you need in one place.
+        </p>
+        <a href="#products-grid"> Shop Now</a>
+      </div>
+    </section>
+
+    <section class="catgs">
+      <h2>Our categories</h2>
+      <h4>Explore our latest designs curated just for you!</h4>
+      <div class="container">
+        <div class="catg">
+          <img src="imgs/jewellery.png" alt="" />
+          <div class="text-area">
+            <h3>jewelery</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab minima
+              aliquam harum et. Ea voluptatibus eum eius sint quaerat 
+            </p>
+          </div>
+        </div>
+
+        <div class="catg">
+          <img src="imgs/mens.png" alt="" />
+          <div class="text-area">
+            <h3>men's clothing</h3>
+             <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab minima
+              aliquam harum et. Ea voluptatibus eum eius sint quaerat 
+            </p>
+          </div>
+        </div>
+
+        <div class="catg">
+          <img src="imgs/women.png" alt="" />
+          <div class="text-area">
+            <h3>women's clothing</h3>
+             <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab minima
+              aliquam harum et. Ea voluptatibus eum eius sint quaerat
+            </p>
+          </div>
+        </div>
+
+        <div class="catg">
+          <img src="imgs/4.jpg" alt="" />
+          <div class="text-area">
+            <h3>electronics</h3>
+             <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab minima
+              aliquam harum et. Ea voluptatibus eum eius sint quaerat 
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products-grid">
+      <h2 class="section-title">Our Products</h2>
+      <div class="filter-buttons">
+        <button data-filter="all" class="filter-btn active">All</button>
+        <button class="filter-btn">Men</button>
+        <button class="filter-btn">Women</button>
+        <button class="filter-btn">Kids</button>
+        <button class="filter-btn">Kids</button>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product Card -->
+        <!-- <div class="product-card">
+          <img src="imgs/1.jpg" alt="Product Name" />
+          <h3 class="product-title">Premium T-Shirt</h3>
+          <p class="product-desc">
+            Soft and stylish black cotton T-shirt with modern fit.
+          </p>
+
+          <div class="rating">★★★★☆ <span>(120)</span></div>
+
+          <div class="price-stock">
+            <span class="price">$39.99</span>
+            <span class="stock">In Stock: 23</span>
+          </div>
+
+          <button class="add-to-cart">Add to Cart</button>
+        </div> -->
+
+        <!-- Repeat other products... -->
+      </div>
+    </section>
+
+    <aside class="cart-container hidden">
+      <div class="header">
+        <h2 class="cart-title">Your Cart</h2>
+        <span>X</span>
+      </div>
+      <div class="cart-body">
+        <!-- <div class="cart-item">
+          <div class="item-info">
+            <img src="imgs/1.jpg" alt="product" />
+            <div class="item-text">
+              <h4>Premium T-Shirt</h4>
+              <span>Qty: 1</span>
+              <div class="btns">
+                <button class="increase">+</button>
+                <button class="decrease">-</button>
+              </div>
+            </div>
+          </div>
+          <div class="item-price">$39.99</div>
+        </div>
+
+        <div class="cart-item">
+          <div class="item-info">
+            <img src="imgs/2.jpg" alt="product" />
+            <div class="item-text">
+              <h4>Smart Watch</h4>
+              <span>Qty: 2</span>
+            </div>
+          </div>
+          <div class="item-price">$99.98</div>
+        </div> -->
+      </div>
+      <div class="cart-total">
+        <span>Total:</span>
+        <span>$139.97</span>
+      </div>
+
+      <button class="checkout-btn">Confirm Purchase</button>
+    </aside>
+
+    <footer class="footer">
+  <div class="footer-container">
+    <h3 class="footer-logo">GoldenCart</h3>
+    <p class="footer-desc">Shop smart with GoldenCart – premium quality, golden prices.</p>
+
+    <div class="footer-social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-x-twitter"></i></a>
+    </div>
+
+    <p class="footer-copy">© 2025 GoldenCart. All rights reserved.</p>
+  </div>
+</footer>
+
+
+    <script src="main.js"></script>
+    <script
+      src="https://kit.fontawesome.com/8a2c15d605.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
